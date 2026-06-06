@@ -1,0 +1,58 @@
+/* assets/css/styles.css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 100% !important; /* Força largura total sobrepondo o Bootstrap */
+    margin: 20px 0 0 0 !important; /* Força alinhamento à esquerda (margem 0) sobrepondo o auto do Bootstrap */
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+form {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%; /* Garante que o formulário ocupe toda a largura disponível */
+}
+
+.form-group {
+    margin-bottom: 10px; /* Reduz o espaçamento entre os campos */
+}
+
+.form-control {
+    padding: 6px 10px; /* Reduz o padding dos inputs para deixar mais compacto */
+    font-size: 14px; /* Ajusta o tamanho da fonte */
+    width: 100%; /* Faz os inputs ocuparem toda a largura do formulário */
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 100%; /* Faz os botões ocuparem toda a largura */
+}
+
+#searchDropdown {
+    width: 100%; /* Ajusta a largura da luv para ocupar o espaço completo */
+    max-width: 300px; /* Limita a largura da luv */
+}
+
+#searchDropdown .dropdown-menu {
+    position: absolute;
+    max-width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
